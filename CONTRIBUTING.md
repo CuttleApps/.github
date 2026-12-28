@@ -2,12 +2,12 @@
 
 Thanks for helping. You don't need to write code to be useful.
 
-The repos keep their old names: CuttleNotes is `squill`, CuttleTube is `angelfish`, CuttleFeed is `butterflyfish` and Cuttle Apps is `shoal`.
+The repos carry the app names: `cuttlenotes`, `cuttletube`, `cuttlefeed` and `cuttleapps`. Packages and Android IDs inside them keep their old names, so updates carry on working.
 
 ## Report a bug
 
 Update to the newest build first, then check the app's open issues. If it's new, open an issue in that app's repo:
-[CuttleNotes](https://github.com/ShoalApps/squill/issues), [CuttleTube](https://github.com/ShoalApps/angelfish/issues), [CuttleFeed](https://github.com/ShoalApps/butterflyfish/issues) or [Cuttle Apps](https://github.com/ShoalApps/shoal/issues).
+[CuttleNotes](https://github.com/ShoalApps/cuttlenotes/issues), [CuttleTube](https://github.com/ShoalApps/cuttletube/issues), [CuttleFeed](https://github.com/ShoalApps/cuttlefeed/issues) or [Cuttle Apps](https://github.com/ShoalApps/cuttleapps/issues).
 
 Issues are public, so leave out passwords, sign-in codes and personal details. For security problems, follow the [security policy](https://github.com/ShoalApps/.github/blob/main/SECURITY.md) instead.
 

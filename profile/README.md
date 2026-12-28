@@ -7,10 +7,10 @@ We make free, open-source Android apps. They have no ads or tracking, and they t
 
 | App | What it does | |
 | --- | --- | --- |
-| CuttleTube<br>was Angelfish | YouTube without a Google account, with downloads, SponsorBlock and a TV mode | [Download](https://github.com/ShoalApps/angelfish/releases/latest) · [Code](https://github.com/ShoalApps/angelfish) |
-| CuttleFeed<br>was Butterflyfish | Bluesky, RSS feeds, podcasts and Lemmy, with a tab for X | [Download](https://github.com/ShoalApps/butterflyfish/releases/latest) · [Code](https://github.com/ShoalApps/butterflyfish) |
-| CuttleNotes<br>was Squill | Notes, drawings, slides and reminders as ordinary files, on your phone and [your computer](https://github.com/ShoalApps/squill/releases/tag/desktop-latest) | [Download](https://github.com/ShoalApps/squill/releases/latest) · [Code](https://github.com/ShoalApps/squill) |
-| Cuttle Apps<br>was Shoal | Installs the other three and keeps them up to date | [Download](https://github.com/ShoalApps/shoal/releases/latest) · [Code](https://github.com/ShoalApps/shoal) |
+| CuttleTube<br>was Angelfish | YouTube without a Google account, with downloads, SponsorBlock and a TV mode | [Download](https://github.com/ShoalApps/cuttletube/releases/latest) · [Code](https://github.com/ShoalApps/cuttletube) |
+| CuttleFeed<br>was Butterflyfish | Bluesky, RSS feeds, podcasts and Lemmy, with a tab for X | [Download](https://github.com/ShoalApps/cuttlefeed/releases/latest) · [Code](https://github.com/ShoalApps/cuttlefeed) |
+| CuttleNotes<br>was Squill | Notes, drawings, slides and reminders as ordinary files, on your phone and [your computer](https://github.com/ShoalApps/cuttlenotes/releases/tag/desktop-latest) | [Download](https://github.com/ShoalApps/cuttlenotes/releases/latest) · [Code](https://github.com/ShoalApps/cuttlenotes) |
+| Cuttle Apps<br>was Shoal | Installs the other three and keeps them up to date | [Download](https://github.com/ShoalApps/cuttleapps/releases/latest) · [Code](https://github.com/ShoalApps/cuttleapps) |
 
 If you want more than one, start with Cuttle Apps. They need Android 8 or newer, and each app's page has a button for Obtainium.
 

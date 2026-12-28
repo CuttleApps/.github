@@ -1,16 +1,22 @@
-<p align="center"><a href="https://shoalapps.github.io/"><img src="https://raw.githubusercontent.com/ShoalApps/shoalapps.github.io/main/assets/readme/shoalapps.github.io.svg" alt="Cuttle Apps - by the community, for the community" width="100%"></a></p>
+<a href="https://shoalapps.github.io/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ShoalApps/shoalapps.github.io/main/assets/readme/shoalapps.github.io-dark.svg">
+  <img src="https://raw.githubusercontent.com/ShoalApps/shoalapps.github.io/main/assets/readme/shoalapps.github.io.svg" alt="Cuttle Apps" width="100%">
+</picture></a>
 
-Free, open-source Android apps, formerly called Shoal, that take on your wallpaper's colours, with no ads and no tracking.
+We make free, open-source Android apps. They have no ads or tracking, and they take their colours from your wallpaper.
 
-| App | What it does | Get it |
+| App | What it does | |
 | --- | --- | --- |
-| **CuttleNotes**<br>formerly Squill | Notes, drawing, painting, documents, slides and reminders, as ordinary files on your own devices. There's a [computer version](https://github.com/ShoalApps/squill/releases/tag/desktop-latest) too. | [APK](https://github.com/ShoalApps/squill/releases/latest/download/Squill.apk) · [Code](https://github.com/ShoalApps/squill) |
-| **CuttleTube**<br>formerly Angelfish | Watches YouTube without a Google account, with offline videos, SponsorBlock and a TV mode. | [APK](https://github.com/ShoalApps/angelfish/releases/latest/download/Angelfish.apk) · [Code](https://github.com/ShoalApps/angelfish) |
-| **CuttleFeed**<br>formerly Butterflyfish | A Bluesky client, with a tab for X. | [APK](https://github.com/ShoalApps/butterflyfish/releases/latest/download/Butterflyfish.apk) · [Code](https://github.com/ShoalApps/butterflyfish) |
-| **Cuttle Apps**<br>formerly Shoal | Installs the other three and keeps them, and itself, up to date. | [APK](https://github.com/ShoalApps/shoal/releases/latest/download/Shoal.apk) · [Code](https://github.com/ShoalApps/shoal) |
+| CuttleTube<br>was Angelfish | YouTube without a Google account, with downloads, SponsorBlock and a TV mode | [Download](https://github.com/ShoalApps/angelfish/releases/latest) · [Code](https://github.com/ShoalApps/angelfish) |
+| CuttleFeed<br>was Butterflyfish | Bluesky, RSS feeds, podcasts and Lemmy, with a tab for X | [Download](https://github.com/ShoalApps/butterflyfish/releases/latest) · [Code](https://github.com/ShoalApps/butterflyfish) |
+| CuttleNotes<br>was Squill | Notes, drawings, slides and reminders as ordinary files, on your phone and [your computer](https://github.com/ShoalApps/squill/releases/tag/desktop-latest) | [Download](https://github.com/ShoalApps/squill/releases/latest) · [Code](https://github.com/ShoalApps/squill) |
+| Cuttle Apps<br>was Shoal | Installs the other three and keeps them up to date | [Download](https://github.com/ShoalApps/shoal/releases/latest) · [Code](https://github.com/ShoalApps/shoal) |
 
-New here? Start with Cuttle Apps and install the rest from it. The apps need Android 8 or newer.
+If you want more than one, start with Cuttle Apps. They need Android 8 or newer, and each app's page has a button for Obtainium.
 
-[Website](https://shoalapps.github.io/) · [Help](https://shoalapps.github.io/help.html) · [What's new](https://shoalapps.github.io/news.html) · [Roadmap](https://github.com/ShoalApps/shoalapps.github.io/blob/main/ROADMAP.md) · [Support us on Liberapay](https://liberapay.com/ShoalApps)
+**AI disclosure:** AI made most of this. Claude, from Anthropic, wrote most of the code, tests, documents and drawings, and
+[calamityCocoa](https://github.com/calamityCocoa) decides what the apps should do. The website says more about [how AI is used](https://shoalapps.github.io/#ai).
 
-<sub>Not affiliated with Google, YouTube, Bluesky or X.</sub>
+[Website](https://shoalapps.github.io/) · [Help](https://shoalapps.github.io/help.html) · [What's new](https://shoalapps.github.io/news.html) · [Roadmap](https://github.com/ShoalApps/shoalapps.github.io/blob/main/ROADMAP.md) · [Liberapay](https://liberapay.com/ShoalApps)
+
+Not affiliated with Google, YouTube, Bluesky or X.

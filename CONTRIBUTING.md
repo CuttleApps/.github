@@ -7,13 +7,13 @@ The repos carry the app names: `cuttlenotes`, `cuttletube`, `cuttlefeed` and `cu
 ## Report a bug
 
 Update to the newest build first, then check the app's open issues. If it's new, open an issue in that app's repo:
-[CuttleNotes](https://github.com/ShoalApps/cuttlenotes/issues), [CuttleTube](https://github.com/ShoalApps/cuttletube/issues), [CuttleFeed](https://github.com/ShoalApps/cuttlefeed/issues) or [Cuttle Apps](https://github.com/ShoalApps/cuttleapps/issues).
+[CuttleNotes](https://github.com/CuttleApps/cuttlenotes/issues), [CuttleTube](https://github.com/CuttleApps/cuttletube/issues), [CuttleFeed](https://github.com/CuttleApps/cuttlefeed/issues) or [Cuttle Apps](https://github.com/CuttleApps/cuttleapps/issues).
 
-Issues are public, so leave out passwords, sign-in codes and personal details. For security problems, follow the [security policy](https://github.com/ShoalApps/.github/blob/main/SECURITY.md) instead.
+Issues are public, so leave out passwords, sign-in codes and personal details. For security problems, follow the [security policy](https://github.com/CuttleApps/.github/blob/main/SECURITY.md) instead.
 
 ## Suggest an idea
 
-Look at the [roadmap](https://github.com/ShoalApps/shoalapps.github.io/blob/main/ROADMAP.md), then open an issue saying what you'd like to do and why.
+Look at the [roadmap](https://github.com/CuttleApps/cuttleapps.github.io/blob/main/ROADMAP.md), then open an issue saying what you'd like to do and why.
 
 ## Translate
 

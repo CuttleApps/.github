@@ -9,7 +9,7 @@ body:
 
         **This issue will be public.** Don't include passwords, app passwords, sign-in codes, cookies or personal details, and check screenshots and logs for them too.
 
-        Found a security problem? Don't describe it here. Follow the [security policy](https://github.com/ShoalApps/.github/blob/main/SECURITY.md).
+        Found a security problem? Don't describe it here. Follow the [security policy](https://github.com/CuttleApps/.github/blob/main/SECURITY.md).
   - type: dropdown
     id: app
     attributes:

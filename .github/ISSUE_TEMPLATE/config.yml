@@ -1,8 +1,8 @@
 blank_issues_enabled: true
 contact_links:
   - name: Help
-    url: https://shoalapps.github.io/help.html
+    url: https://cuttleapps.github.io/help.html
     about: Answers to common questions about the apps.
   - name: Roadmap
-    url: https://github.com/ShoalApps/shoalapps.github.io/blob/main/ROADMAP.md
+    url: https://github.com/CuttleApps/cuttleapps.github.io/blob/main/ROADMAP.md
     about: See what's planned before suggesting an idea.
